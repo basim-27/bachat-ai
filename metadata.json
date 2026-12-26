@@ -1,0 +1,6 @@
+{
+  "name": "MonFri Save",
+  "description": "Personal AI-powered Monday-to-Friday saving tracker with streaks, safe-to-spend budgeting, and tailored saving plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
