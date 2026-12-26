@@ -3,13 +3,29 @@
 # 💸 Bachat AI
 ### *Smart AI-Powered Savings & Personal Finance Assistant*
 
-[![Live Demo](https://shields.io)](https://ai.studio)
-[![Built with Gemini](https://shields.io)](https://ai.studio)
-[![TypeScript](https://shields.io)](https://typescriptlang.org)
-[![Vite](https://shields.io)](https://vitejs.dev)
-[![Bun](https://shields.io)](https://bun.sh)
+<p>
+  <a href="https://ai.studio">
+    <img src="https://shields.io" alt="Live Demo" />
+  </a>
+  <a href="https://ai.studio">
+    <img src="https://shields.io" alt="Built with Gemini" />
+  </a>
+  <a href="https://typescriptlang.org">
+    <img src="https://shields.io" alt="TypeScript" />
+  </a>
+  <a href="https://vitejs.dev">
+    <img src="https://shields.io" alt="Vite" />
+  </a>
+  <a href="https://bun.sh">
+    <img src="https://shields.io" alt="Bun" />
+  </a>
+</p>
 
-[🌐 Launch Live App](https://ai.studio) · [✨ Open in AI Studio](https://ai.studio) · [🐛 Report Bug](https://github.com)
+<p>
+  <a href="https://ai.studio">🌐 Launch Live App</a> •
+  <a href="https://ai.studio">✨ Open in AI Studio</a> •
+  <a href="https://github.com">🐛 Report Bug</a>
+</p>
 
 </div>
 
@@ -111,3 +127,4 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 <div align="center">
   Made with ❤️ by <a href="https://github.com">Basim</a>
 </div>
+
