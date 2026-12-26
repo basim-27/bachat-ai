@@ -3,12 +3,13 @@
 # 💸 Bachat AI
 ### *Smart AI-Powered Savings & Personal Finance Assistant*
 
+[![Live Demo](https://shields.io)](https://ai.studio)
 [![Built with Gemini](https://shields.io)](https://ai.studio)
 [![TypeScript](https://shields.io)](https://typescriptlang.org)
 [![Vite](https://shields.io)](https://vitejs.dev)
-[![Bun / Node.js](https://shields.io)](https://nodejs.org)
+[![Bun](https://shields.io)](https://bun.sh)
 
-[✨ Live Preview in Google AI Studio](https://ai.studio) · [🐛 Report Bug](https://github.com) · [💡 Request Feature](https://github.com)
+[🌐 Launch Live App](https://ai.studio) · [✨ Open in AI Studio](https://ai.studio) · [🐛 Report Bug](https://github.com)
 
 </div>
 
@@ -94,10 +95,10 @@ Once running, open your browser and navigate to the local URL shown in your term
 
 ---
 
-## 🌐 Try Online
+## 🌐 Live Deployment
 
-Don't want to set it up locally? Test and interact with the app directly in **Google AI Studio**:  
-👉 **[Open Bachat AI in Google AI Studio](https://ai.studio)**
+Try the live app directly in your browser without any setup:  
+👉 **[bachatai.ai.studio](https://ai.studio)**
 
 ---
 
